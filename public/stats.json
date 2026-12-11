@@ -47,7 +47,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "multishot",
@@ -64,7 +65,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "critical-chance",
@@ -81,7 +83,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "critical-damage",
@@ -98,7 +101,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "status-chance",
@@ -115,7 +119,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "fire-rate",
@@ -132,7 +137,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "cold",
@@ -148,7 +154,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "electricity",
@@ -164,7 +171,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "heat",
@@ -180,7 +188,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "toxin",
@@ -196,7 +205,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "impact",
@@ -213,7 +223,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "slash",
@@ -230,7 +241,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "puncture",
@@ -247,7 +259,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "corpus",
@@ -264,7 +277,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "grineer",
@@ -281,7 +295,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "infested",
@@ -298,7 +313,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "ammo",
@@ -315,7 +331,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "magazine",
@@ -332,7 +349,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "reload",
@@ -349,7 +367,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "projectile",
@@ -366,7 +385,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "punch",
@@ -382,7 +402,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "duration",
@@ -399,7 +420,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "recoil",
@@ -416,7 +438,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "zoom",
@@ -433,7 +456,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "combo",
@@ -449,7 +473,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "combo-negative",
@@ -465,7 +490,8 @@
       "traits": [
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "combo-duration",
@@ -482,7 +508,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "slide",
@@ -499,7 +526,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "finisher",
@@ -516,7 +544,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "initial",
@@ -532,7 +561,8 @@
       "traits": [
         "positive"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "efficiency",
@@ -549,7 +579,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "range",
@@ -566,7 +597,8 @@
         "positive",
         "negative"
       ],
-      "spliced": false
+      "spliced": false,
+      "recipes": []
     },
     {
       "id": "ammo-efficiency",
@@ -582,7 +614,17 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "magazine",
+          "reload"
+        ],
+        [
+          "recoil",
+          "ammo"
+        ]
+      ]
     },
     {
       "id": "blast",
@@ -598,7 +640,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "heat",
+          "cold"
+        ]
+      ]
     },
     {
       "id": "corrosive",
@@ -614,7 +662,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "toxin",
+          "electricity"
+        ]
+      ]
     },
     {
       "id": "orokin",
@@ -630,7 +684,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "grineer",
+          "corpus"
+        ]
+      ]
     },
     {
       "id": "scaldra",
@@ -646,7 +706,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "infested",
+          "grineer"
+        ]
+      ]
     },
     {
       "id": "techrot",
@@ -662,7 +728,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "corpus",
+          "infested"
+        ]
+      ]
     },
     {
       "id": "gas",
@@ -678,7 +750,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "toxin",
+          "heat"
+        ]
+      ]
     },
     {
       "id": "heavy-wind-up",
@@ -694,7 +772,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "efficiency",
+          "combo-duration"
+        ]
+      ]
     },
     {
       "id": "magnetic",
@@ -710,7 +794,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "electricity",
+          "cold"
+        ]
+      ]
     },
     {
       "id": "heavy-damage",
@@ -726,7 +816,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "efficiency",
+          "combo"
+        ]
+      ]
     },
     {
       "id": "parry",
@@ -742,7 +838,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "fire-rate",
+          "range"
+        ]
+      ]
     },
     {
       "id": "radiation",
@@ -758,7 +860,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "heat",
+          "electricity"
+        ]
+      ]
     },
     {
       "id": "holstered-reload",
@@ -774,7 +882,17 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "ammo",
+          "reload"
+        ],
+        [
+          "ammo",
+          "magazine"
+        ]
+      ]
     },
     {
       "id": "slam",
@@ -790,7 +908,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "damage",
+          "fire-rate"
+        ]
+      ]
     },
     {
       "id": "status-damage",
@@ -806,7 +930,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "damage",
+          "status-chance"
+        ]
+      ]
     },
     {
       "id": "viral",
@@ -822,7 +952,13 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "toxin",
+          "cold"
+        ]
+      ]
     },
     {
       "id": "weakpoint-damage",
@@ -838,7 +974,17 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "damage",
+          "zoom"
+        ],
+        [
+          "damage",
+          "multishot"
+        ]
+      ]
     },
     {
       "id": "weakpoint-critical",
@@ -854,7 +1000,17 @@
       "traits": [
         "positive"
       ],
-      "spliced": true
+      "spliced": true,
+      "recipes": [
+        [
+          "critical-chance",
+          "zoom"
+        ],
+        [
+          "critical-chance",
+          "multishot"
+        ]
+      ]
     }
   ],
   "splicedSource": "https://wiki.warframe.com/w/Riven_Mods#Spliced_Values"

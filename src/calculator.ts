@@ -10,7 +10,14 @@ export function rangeFor(stat: Stat, category: number, multiplier: number) {
   const low = display(center * .9), high = display(center * 1.1)
   return { min: Math.min(low, high), max: Math.max(low, high), low, high }
 }
-export function grade(value: number, range: ReturnType<typeof rangeFor>, negative: boolean) {
+export function grade(value: number, range: ReturnType<typeof rangeFor>) {
   const position = (value - range.low) / (range.high - range.low)
-  return { score: Math.max(0, Math.min(100, (negative ? 1 - position : position) * 100)), outside: value < range.min - .05 || value > range.max + .05 }
+  return { score: Math.max(0, Math.min(100, position * 100)), outside: value < range.min - .05 || value > range.max + .05 }
+}
+export function normalizeNegativeInput(input: string, range: ReturnType<typeof rangeFor>) {
+  return input !== '' && Number(input) > 0 && range.max < 0 ? `-${input.replace(/^\+/, '')}` : input
+}
+export function spliceValue(range: ReturnType<typeof rangeFor>, ...qualities: number[]) {
+  const quality = Math.max(...qualities)
+  return { quality, value: range.low + (range.high - range.low) * quality / 100 }
 }
