@@ -94,3 +94,4 @@ h1 { font-size: 24px; }
 .wiki-button { color: #e2d4ee; text-decoration: none; border: 1px solid #50415e; border-radius: 7px; padding: 8px 14px; font-size: 15px; background: #211b2a; }
 .wiki-button:hover { background: #30243e; border-color: #a17cbe; }
 @media (max-width: 620px) { .header-actions { gap: 6px; } .header-actions .reset { font-size: 12px; padding: 6px; } .wiki-button { font-size: 13px; padding: 7px 10px; } }
+.spliced-badge { display: block; width: fit-content; margin-top: 4px; color: #d7b5f3; font-size: 10px; font-weight: 500; letter-spacing: .4px; }

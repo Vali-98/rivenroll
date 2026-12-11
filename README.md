@@ -1,6 +1,6 @@
 # Riven Roll
 
-A compact React calculator for max-rank Riven stat quality, using the 32 ordinary attributes from the Warframe wiki. Spliced attributes are outside the current scope.
+A compact React calculator for max-rank Riven stat quality, using all 32 ordinary attributes and 18 spliced attributes from the Warframe wiki.
 
 Data: https://wiki.warframe.com/w/Riven_Mods#Base_Values_2
 

@@ -4,7 +4,9 @@ export function rangeFor(stat: Stat, category: number, multiplier: number) {
   const base = stat.base[category]
   if (base == null) throw new Error('Unsupported category')
   const center = base * 10 * (data.rank + 1) * data.disposition * multiplier
-  const display = (v: number) => stat.unit === '×' ? 1 + v : stat.unit === '%' ? v * (stat.id === 'combo-negative' ? -100 : 100) : v
+  const inverted = stat.id === 'combo-negative' || stat.id === 'ammo-efficiency'
+  // Parry Angle is stored as a percentage, but the game omits its percent sign.
+  const display = (v: number) => stat.unit === '×' ? 1 + v : stat.unit === '%' || stat.id === 'parry' ? v * (inverted ? -100 : 100) : v
   const low = display(center * .9), high = display(center * 1.1)
   return { min: Math.min(low, high), max: Math.max(low, high), low, high }
 }

@@ -46,7 +46,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "multishot",
@@ -62,7 +63,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "critical-chance",
@@ -78,7 +80,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "critical-damage",
@@ -94,7 +97,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "status-chance",
@@ -110,7 +114,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "fire-rate",
@@ -126,7 +131,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "cold",
@@ -141,7 +147,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "electricity",
@@ -156,7 +163,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "heat",
@@ -171,7 +179,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "toxin",
@@ -186,7 +195,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "impact",
@@ -202,7 +212,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "slash",
@@ -218,7 +229,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "puncture",
@@ -234,7 +246,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "corpus",
@@ -250,7 +263,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "grineer",
@@ -266,7 +280,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "infested",
@@ -282,7 +297,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "ammo",
@@ -298,7 +314,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "magazine",
@@ -314,7 +331,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "reload",
@@ -330,7 +348,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "projectile",
@@ -346,7 +365,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "punch",
@@ -361,7 +381,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "duration",
@@ -377,7 +398,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "recoil",
@@ -393,7 +415,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "zoom",
@@ -409,7 +432,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "combo",
@@ -424,7 +448,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "combo-negative",
@@ -439,7 +464,8 @@
       ],
       "traits": [
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "combo-duration",
@@ -455,7 +481,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "slide",
@@ -471,7 +498,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "finisher",
@@ -487,7 +515,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "initial",
@@ -502,7 +531,8 @@
       ],
       "traits": [
         "positive"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "efficiency",
@@ -518,7 +548,8 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
     },
     {
       "id": "range",
@@ -534,7 +565,297 @@
       "traits": [
         "positive",
         "negative"
-      ]
+      ],
+      "spliced": false
+    },
+    {
+      "id": "ammo-efficiency",
+      "name": "Ammo Efficiency",
+      "unit": "%",
+      "base": [
+        -0.005,
+        -0.005,
+        -0.005,
+        -0.005,
+        null
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "blast",
+      "name": "Blast Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "corrosive",
+      "name": "Corrosive Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "orokin",
+      "name": "Damage vs. Orokin",
+      "unit": "×",
+      "base": [
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "scaldra",
+      "name": "Damage vs. Scaldra",
+      "unit": "×",
+      "base": [
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "techrot",
+      "name": "Damage vs. Techrot",
+      "unit": "×",
+      "base": [
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "gas",
+      "name": "Gas Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "heavy-wind-up",
+      "name": "Heavy Attack Wind Up Speed",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.0133
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "magnetic",
+      "name": "Magnetic Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "heavy-damage",
+      "name": "Melee Damage On Heavy Attack",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.0133
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "parry",
+      "name": "Parry Angle",
+      "unit": "",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.009
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "radiation",
+      "name": "Radiation Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "holstered-reload",
+      "name": "Reload While Holstered",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        null,
+        null
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "slam",
+      "name": "Slam Attack Damage",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.0133
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "status-damage",
+      "name": "Status Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "viral",
+      "name": "Viral Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "weakpoint-damage",
+      "name": "Weakpoint Damage",
+      "unit": "%",
+      "base": [
+        0.025,
+        0.025,
+        0.025,
+        0.025,
+        null
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
+    },
+    {
+      "id": "weakpoint-critical",
+      "name": "Weakpoint Critical Chance",
+      "unit": "%",
+      "base": [
+        0.0275,
+        0.0275,
+        0.0275,
+        0.0275,
+        null
+      ],
+      "traits": [
+        "positive"
+      ],
+      "spliced": true
     }
-  ]
+  ],
+  "splicedSource": "https://wiki.warframe.com/w/Riven_Mods#Spliced_Values"
 }
