@@ -1,0 +1,13 @@
+services:
+  rivenroll:
+    # In Dockge, set RIVEN_BUILD_CONTEXT to https://github.com/OWNER/REPO.git#main
+    build:
+      context: ${RIVEN_BUILD_CONTEXT:-.}
+    restart: unless-stopped
+    ports:
+      - "${RIVEN_BIND_ADDRESS:-0.0.0.0}:${RIVEN_PORT:-8088}:8080"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

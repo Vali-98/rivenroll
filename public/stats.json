@@ -1,0 +1,540 @@
+{
+  "source": "https://wiki.warframe.com/w/Riven_Mods#Base_Values_2",
+  "verified": "2026-12-11",
+  "rank": 8,
+  "disposition": 1.2,
+  "variation": [
+    0.9,
+    1.1
+  ],
+  "categories": [
+    "Rifle",
+    "Shotgun",
+    "Pistol",
+    "Archgun",
+    "Melee"
+  ],
+  "layouts": {
+    "2/0": {
+      "bonus": 0.99,
+      "negative": 0
+    },
+    "2/1": {
+      "bonus": 1.2375,
+      "negative": -0.495
+    },
+    "3/0": {
+      "bonus": 0.75,
+      "negative": 0
+    },
+    "3/1": {
+      "bonus": 0.9375,
+      "negative": -0.75
+    }
+  },
+  "stats": [
+    {
+      "id": "damage",
+      "name": "Damage",
+      "unit": "%",
+      "base": [
+        0.0183333,
+        0.0183,
+        0.0244,
+        0.0111,
+        0.0183
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "multishot",
+      "name": "Multishot",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.0133,
+        0.0133,
+        0.0067,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "critical-chance",
+      "name": "Critical Chance",
+      "unit": "%",
+      "base": [
+        0.016666,
+        0.01,
+        0.016666,
+        0.0111,
+        0.02
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "critical-damage",
+      "name": "Critical Damage",
+      "unit": "%",
+      "base": [
+        0.013333,
+        0.01,
+        0.01,
+        0.0089,
+        0.01
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "status-chance",
+      "name": "Status Chance",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.0067,
+        0.01
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "fire-rate",
+      "name": "Fire Rate",
+      "unit": "%",
+      "base": [
+        0.00667,
+        0.01,
+        0.0083,
+        0.00667,
+        0.0061
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "cold",
+      "name": "Cold Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.0133,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "electricity",
+      "name": "Electricity Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.0133,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "heat",
+      "name": "Heat Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.0133,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "toxin",
+      "name": "Toxin Damage",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        0.0133,
+        0.01
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "impact",
+      "name": "Impact Damage",
+      "unit": "%",
+      "base": [
+        0.013333,
+        0.013333,
+        0.013333,
+        0.01,
+        0.0133
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "slash",
+      "name": "Slash Damage",
+      "unit": "%",
+      "base": [
+        0.013333,
+        0.013333,
+        0.013333,
+        0.01,
+        0.0133
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "puncture",
+      "name": "Puncture Damage",
+      "unit": "%",
+      "base": [
+        0.01333,
+        0.01333,
+        0.01333,
+        0.01,
+        0.0133
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "corpus",
+      "name": "Damage vs. Corpus",
+      "unit": "×",
+      "base": [
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "grineer",
+      "name": "Damage vs. Grineer",
+      "unit": "×",
+      "base": [
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "infested",
+      "name": "Damage vs. Infested",
+      "unit": "×",
+      "base": [
+        0.005,
+        0.005,
+        0.005,
+        0.005,
+        0.005
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "ammo",
+      "name": "Ammo Maximum",
+      "unit": "%",
+      "base": [
+        0.00555,
+        0.01,
+        0.01,
+        0.0111,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "magazine",
+      "name": "Magazine Capacity",
+      "unit": "%",
+      "base": [
+        0.005555,
+        0.005555,
+        0.005555,
+        0.0067,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "reload",
+      "name": "Reload Speed",
+      "unit": "%",
+      "base": [
+        0.005555,
+        0.005555,
+        0.005555,
+        0.0111,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "projectile",
+      "name": "Projectile Speed",
+      "unit": "%",
+      "base": [
+        0.01,
+        0.01,
+        0.01,
+        null,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "punch",
+      "name": "Punch Through",
+      "unit": "m",
+      "base": [
+        0.03,
+        0.03,
+        0.03,
+        0.03,
+        null
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "duration",
+      "name": "Status Duration",
+      "unit": "%",
+      "base": [
+        0.01111,
+        0.01111,
+        0.01111,
+        0.01111,
+        0.01111
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "recoil",
+      "name": "Weapon Recoil",
+      "unit": "%",
+      "base": [
+        -0.01,
+        -0.01,
+        -0.01,
+        -0.01,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "unit": "%",
+      "base": [
+        0.006666,
+        0.004666,
+        0.0089,
+        0.006666,
+        null
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "combo",
+      "name": "Additional Combo Count Chance",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.00653
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "combo-negative",
+      "name": "Chance to Gain Combo Count",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        -0.01165
+      ],
+      "traits": [
+        "negative"
+      ]
+    },
+    {
+      "id": "combo-duration",
+      "name": "Combo Duration",
+      "unit": "s",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.09
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "slide",
+      "name": "Critical Chance for Slide Attack",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.013334
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "finisher",
+      "name": "Finisher Damage",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.0133
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "initial",
+      "name": "Initial Combo",
+      "unit": "",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.27224
+      ],
+      "traits": [
+        "positive"
+      ]
+    },
+    {
+      "id": "efficiency",
+      "name": "Heavy Attack Efficiency",
+      "unit": "%",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.00816
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    },
+    {
+      "id": "range",
+      "name": "Range",
+      "unit": "m",
+      "base": [
+        null,
+        null,
+        null,
+        null,
+        0.02158
+      ],
+      "traits": [
+        "positive",
+        "negative"
+      ]
+    }
+  ]
+}

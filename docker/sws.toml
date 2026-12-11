@@ -1,0 +1,9 @@
+[general]
+host = "0.0.0.0"
+port = 8080
+root = "/public"
+log-level = "info"
+compression = true
+# Disable the server's default day-long cache policy for index.html.
+cache-control-headers = false
+
